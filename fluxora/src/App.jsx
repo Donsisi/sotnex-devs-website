@@ -3,6 +3,7 @@ import Hero from './components/Hero.jsx'
 import About from './components/About.jsx'
 import CustomSoftware from './components/CustomSoftware.jsx'
 import AppShowcase from './components/AppShowcase.jsx'
+import Footer from './components/Footer.jsx'
 
 export default function App() {
   const path = window.location.pathname.replace(/\/+$/, '') || '/'
@@ -16,11 +17,17 @@ export default function App() {
 
   return (
     <>
-      <a className="skip-link" href="#main">Skip to content</a>
+      <a className="skip-link" href="#main">
+        Skip to content
+      </a>
+
       <Navbar />
+
       <main id="main">
         {pages[path] || <Hero />}
       </main>
+
+      <Footer />
     </>
   )
 }
