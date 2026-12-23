@@ -3,6 +3,10 @@
     {
       "source": "/about",
       "destination": "/index.html"
+    },
+    {
+      "source": "/custom-software",
+      "destination": "/index.html"
     }
   ]
 }
