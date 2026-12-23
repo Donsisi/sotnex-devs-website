@@ -1,5 +1,3 @@
-/* Reference: logo hard left, links in a centred outlined capsule where each item
-   carries its own soft chip, one white pill CTA hard right. Bar is transparent. */
 .nav {
   position: absolute;
   inset: 0 0 auto;
@@ -21,90 +19,11 @@
   letter-spacing: -0.025em;
 }
 
-.nav__logo { width: 1.3em; height: 1.3em; }
-
-.nav__pill {
-  display: none;
-  padding: 5px;
-  border: 1px solid var(--hair);
-  border-radius: 12px;
-  background: rgba(28, 10, 2, 0.34);
-  backdrop-filter: blur(14px);
-  -webkit-backdrop-filter: blur(14px);
+.nav__logo {
+  width: 1.3em;
+  height: 1.3em;
 }
 
-.nav__pill ul {
-  display: flex;
-  align-items: center;
-  gap: 3px;
-  margin: 0;
-  padding: 0;
-  list-style: none;
-}
-
-.nav__pill a {
-  display: inline-flex;
-  align-items: center;
-  gap: 6px;
-  padding: 8px 13px;
-  border-radius: 8px;
-  font-size: 13.5px;
-  font-weight: 450;
-  color: rgba(255, 255, 255, 0.82);
-  background: rgba(255, 255, 255, 0.05);
-  transition: background-color 0.3s var(--ease-out), color 0.3s var(--ease-out);
-}
-.nav__pill a:hover { background: rgba(255, 255, 255, 0.14); color: #fff; }
-
-.nav__chev { width: 10px; height: 10px; opacity: 0.7; }
-
-.nav__actions { display: flex; align-items: center; gap: 10px; }
-
-.nav__cta { font-size: 13.5px; font-weight: 550; }
-
-.nav__burger {
-  display: grid;
-  place-items: center;
-  width: 40px;
-  height: 40px;
-  border: 1px solid var(--hair);
-  border-radius: 10px;
-  background: rgba(28, 10, 2, 0.4);
-  backdrop-filter: blur(10px);
-}
-.nav__burger svg { width: 20px; height: 20px; }
-
-.nav__sheet {
-  position: fixed;
-  inset: 68px 12px auto;
-  padding: 18px;
-  border: 1px solid var(--hair);
-  border-radius: 18px;
-  background: rgba(18, 5, 0, 0.94);
-  backdrop-filter: blur(20px);
-}
-.nav__sheet ul { margin: 0 0 14px; padding: 0; list-style: none; display: grid; gap: 2px; }
-.nav__sheet a {
-  display: block;
-  padding: 12px 10px;
-  border-radius: 10px;
-  font-size: 16px;
-  color: rgba(255, 255, 255, 0.86);
-}
-.nav__sheet a:hover { background: rgba(255, 255, 255, 0.07); }
-.nav__sheet-cta { width: 100%; justify-content: center; padding: 0.85em 1.4em; }
-
-@media (min-width: 940px) {
-  .nav__pill { display: block; }
-  .nav__burger { display: none; }
-}
-
-@media (max-width: 480px) {
-  .nav__cta { display: none; }
-}
-
-
-/* Sotnex brand lockup */
 .nav__brand-copy {
   display: flex;
   flex-direction: column;
@@ -125,4 +44,225 @@
   font-weight: 450;
   letter-spacing: 0.015em;
   opacity: 0.68;
+}
+
+.nav__pill {
+  display: none;
+  padding: 5px;
+  border: 1px solid var(--hair);
+  border-radius: 12px;
+  background: rgba(28, 10, 2, 0.34);
+  backdrop-filter: blur(14px);
+  -webkit-backdrop-filter: blur(14px);
+}
+
+.nav__pill ul {
+  display: flex;
+  align-items: center;
+  gap: 3px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.nav__pill li {
+  position: relative;
+}
+
+.nav__pill a,
+.nav__dropdown-trigger {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 8px 13px;
+  border: 0;
+  border-radius: 8px;
+  font-family: inherit;
+  font-size: 13.5px;
+  font-weight: 450;
+  color: rgba(255, 255, 255, 0.82);
+  background: rgba(255, 255, 255, 0.05);
+  cursor: pointer;
+  transition: background-color 0.3s var(--ease-out),
+    color 0.3s var(--ease-out);
+}
+
+.nav__pill a:hover,
+.nav__dropdown-trigger:hover {
+  background: rgba(255, 255, 255, 0.14);
+  color: #fff;
+}
+
+.nav__chev {
+  width: 10px;
+  height: 10px;
+  opacity: 0.7;
+  transition: transform 0.25s ease;
+}
+
+.nav__chev--open {
+  transform: rotate(180deg);
+}
+
+.nav__dropdown-menu {
+  position: absolute;
+  top: calc(100% + 13px);
+  left: 0;
+  width: 270px;
+  padding: 12px;
+  border: 1px solid var(--hair);
+  border-radius: 15px;
+  background: rgba(18, 5, 0, 0.94);
+  backdrop-filter: blur(22px);
+  -webkit-backdrop-filter: blur(22px);
+  box-shadow: 0 18px 50px rgba(0, 0, 0, 0.3);
+  animation: navDropdownIn 0.2s ease both;
+}
+
+.nav__dropdown-heading {
+  display: block;
+  padding: 7px 10px 11px;
+  font-size: 9px;
+  letter-spacing: 0.13em;
+  color: rgba(255, 255, 255, 0.45);
+}
+
+.nav__dropdown-menu .nav__app-link,
+.nav__mobile-apps a {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 5px;
+  width: 100%;
+  padding: 12px 10px;
+  border-radius: 9px;
+  background: transparent;
+}
+
+.nav__dropdown-menu .nav__app-link:hover,
+.nav__mobile-apps a:hover {
+  background: rgba(255, 255, 255, 0.09);
+}
+
+.nav__app-name {
+  font-size: 14px;
+  font-weight: 600;
+  color: #fff;
+}
+
+.nav__app-description {
+  font-size: 11px;
+  color: rgba(255, 255, 255, 0.55);
+}
+
+@keyframes navDropdownIn {
+  from {
+    opacity: 0;
+    transform: translateY(-7px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.nav__actions {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.nav__cta {
+  font-size: 13.5px;
+  font-weight: 550;
+}
+
+.nav__burger {
+  display: grid;
+  place-items: center;
+  width: 40px;
+  height: 40px;
+  border: 1px solid var(--hair);
+  border-radius: 10px;
+  background: rgba(28, 10, 2, 0.4);
+  backdrop-filter: blur(10px);
+}
+
+.nav__burger svg {
+  width: 20px;
+  height: 20px;
+}
+
+.nav__sheet {
+  position: fixed;
+  inset: 68px 12px auto;
+  max-height: calc(100dvh - 85px);
+  overflow-y: auto;
+  padding: 18px;
+  border: 1px solid var(--hair);
+  border-radius: 18px;
+  background: rgba(18, 5, 0, 0.96);
+  backdrop-filter: blur(20px);
+  -webkit-backdrop-filter: blur(20px);
+}
+
+.nav__sheet ul {
+  margin: 0 0 14px;
+  padding: 0;
+  list-style: none;
+  display: grid;
+  gap: 2px;
+}
+
+.nav__sheet li > a,
+.nav__mobile-apps-trigger {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  width: 100%;
+  padding: 12px 10px;
+  border: 0;
+  border-radius: 10px;
+  font-family: inherit;
+  font-size: 16px;
+  text-align: left;
+  color: rgba(255, 255, 255, 0.86);
+  background: transparent;
+}
+
+.nav__sheet li > a:hover,
+.nav__mobile-apps-trigger:hover {
+  background: rgba(255, 255, 255, 0.07);
+}
+
+.nav__mobile-apps {
+  margin: 2px 0 8px 12px;
+  padding-left: 9px;
+  border-left: 1px solid var(--hair);
+}
+
+.nav__mobile-apps a {
+  padding: 11px 10px;
+}
+
+.nav__sheet-cta {
+  width: 100%;
+  justify-content: center;
+  padding: 0.85em 1.4em;
+}
+
+@media (min-width: 940px) {
+  .nav__pill {
+    display: block;
+  }
+
+  .nav__burger {
+    display: none;
+  }
+}
+
+@media (max-width: 480px) {
+  .nav__cta {
+    display: none;
+  }
 }

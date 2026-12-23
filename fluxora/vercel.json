@@ -1,12 +1,8 @@
 {
   "rewrites": [
-    {
-      "source": "/about",
-      "destination": "/index.html"
-    },
-    {
-      "source": "/custom-software",
-      "destination": "/index.html"
-    }
+    { "source": "/about", "destination": "/index.html" },
+    { "source": "/custom-software", "destination": "/index.html" },
+    { "source": "/my-lawyer", "destination": "/index.html" },
+    { "source": "/guard-manager", "destination": "/index.html" }
   ]
 }
