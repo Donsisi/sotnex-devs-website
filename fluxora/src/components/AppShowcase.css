@@ -15,7 +15,7 @@
 .app-showcase__media {
   position: absolute;
   inset: 0;
-  z-index: -2;
+  z-index: 0;
   overflow: hidden;
 }
 
@@ -31,13 +31,15 @@
 .app-showcase__overlay {
   position: absolute;
   inset: 0;
-  z-index: -1;
+  z-index: 1;
   background:
     linear-gradient(90deg, rgba(10, 5, 3, .96) 0%, rgba(10, 5, 3, .82) 48%, rgba(10, 5, 3, .32) 100%),
     linear-gradient(0deg, rgba(10, 5, 3, .98) 0%, transparent 58%, rgba(10, 5, 3, .35) 100%);
 }
 
 .app-showcase__content {
+  position: relative;
+  z-index: 2;
   width: min(100% - 2 * var(--gutter), 1440px);
   margin-inline: auto;
   padding-top: clamp(130px, 16vh, 190px);
