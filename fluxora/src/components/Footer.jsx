@@ -72,7 +72,7 @@ export default function Footer() {
           </span>
 
           <span>
-            Designed & developed with purpose.
+            Designed & developed by SotnexStudio.
           </span>
         </div>
       </div>
