@@ -1,13 +1,13 @@
 import { useEffect, useState } from 'react'
-import { Chevron, Close, Logo, Menu } from './icons.jsx'
+import { Chevron, Close, Menu } from './icons.jsx'
 import './Navbar.css'
 
 const links = [
-  { label: 'Features', hasMenu: true },
-  { label: 'How It Works' },
-  { label: 'About' },
-  { label: 'Product' },
-  { label: 'Blogs' },
+  { label: 'Mobile Apps', hasMenu: true },
+  { label: 'Websites' },
+  { label: 'Custom Software' },
+  { label: 'Our Approach' },
+  { label: 'About Sotnex' },
 ]
 
 export default function Navbar() {
@@ -20,16 +20,19 @@ export default function Navbar() {
 
   return (
     <header className="nav">
-      <a className="nav__brand" href="#main">
-        <Logo className="nav__logo" />
-        <span>Fluxora</span>
+      <a className="nav__brand" href="/" aria-label="Sotnex Devs home">
+        <img className="nav__logo" src="/favicon.svg" alt="" />
+        <span className="nav__brand-copy">
+          <span className="nav__brand-name">sotnex-devs</span>
+          <span className="nav__brand-credit">powered by siavash sotoudehnia</span>
+        </span>
       </a>
 
       <nav className="nav__pill" aria-label="Primary">
         <ul>
           {links.map((link) => (
             <li key={link.label}>
-              <a href="#main">
+              <a href={link.label === "About Sotnex" ? "/about" : link.label === "Custom Software" ? "/custom-software" : "#main"}>
                 {link.label}
                 {link.hasMenu && <Chevron className="nav__chev" />}
               </a>
@@ -39,7 +42,7 @@ export default function Navbar() {
       </nav>
 
       <div className="nav__actions">
-        <a className="btn btn--light nav__cta" href="#main">Get Started</a>
+        <a className="btn btn--light nav__cta" href="#main">Start a Project</a>
         <button
           className="nav__burger"
           type="button"
@@ -56,12 +59,12 @@ export default function Navbar() {
           <ul>
             {links.map((link) => (
               <li key={link.label}>
-                <a href="#main" onClick={() => setOpen(false)}>{link.label}</a>
+                <a href={link.label === "About Sotnex" ? "/about" : link.label === "Custom Software" ? "/custom-software" : "#main"} onClick={() => setOpen(false)}>{link.label}</a>
               </li>
             ))}
           </ul>
           <a className="btn btn--flame nav__sheet-cta" href="#main" onClick={() => setOpen(false)}>
-            Get Started
+            Start a Project
           </a>
         </div>
       )}

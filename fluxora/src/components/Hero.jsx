@@ -3,8 +3,8 @@ import { ArrowRight, Globe, partners } from './icons.jsx'
 import './Hero.css'
 
 const stats = [
-  { value: '150+', label: 'Projects delivered' },
-  { value: '98%', label: 'Client satisfaction' },
+  { value: 'Mobile', label: 'Application design & development' },
+  { value: 'Web', label: 'Website design & engineering' },
 ]
 
 const bars = [34, 52, 44, 70, 88]
@@ -21,10 +21,6 @@ export default function Hero() {
     const play = video.play()
     if (play?.catch) play.catch(() => {})
 
-    if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
-      video.pause()
-      setReady(true)
-    }
   }, [])
 
   return (
@@ -52,23 +48,24 @@ export default function Hero() {
         <div className="hero__lead">
           <p className="hero__note">
             <Globe className="hero__note-icon" />
-            <span>Hub support peoples from<br />all over the world</span>
+            <span>Independent technology studio<br />Building for a digital-first world</span>
           </p>
 
           <h1 className="hero__title">
-            Technology<br />
-            Crafted for All<br />
-            Not <em>Machines</em>
+            Ideas Into<br />
+            Digital <em>Products</em><br />
+            That Move Business
           </h1>
 
           <p className="hero__sub">
-            We create clear, intuitive, and accessible digital
-            experiences shaped by real human behavior.
+            Sotnex Devs designs and builds mobile applications and modern
+            websites — combining thoughtful experiences with dependable
+            engineering to turn ideas into working digital products.
           </p>
 
           <div className="hero__cta">
             <a className="btn btn--flame hero__go" href="#main">
-              Get started
+              Explore Sotnex
               <span className="hero__go-dot" aria-hidden="true"><ArrowRight /></span>
             </a>
 
@@ -80,8 +77,8 @@ export default function Hero() {
                 <i style={{ '--a': '#d8434b', '--b': '#ff8a8f' }} />
               </div>
               <span className="hero__proof-text">
-                <strong>650+ Happy Clients</strong>
-                Live Support
+                <strong>From concept to launch</strong>
+                Clear process. Thoughtful delivery.
               </span>
             </div>
           </div>
@@ -105,20 +102,21 @@ export default function Hero() {
                 <span key={i} style={{ height: `${h}%` }} />
               ))}
             </div>
-            <p className="ghost__kpi"><strong>+42%</strong>Experience<br />Performance</p>
+            <p className="ghost__kpi"><strong>01</strong>Idea to<br />Implementation</p>
           </div>
-          <h2 className="ghost__title">Measure Real Impact</h2>
+          <h2 className="ghost__title">Engineered With Purpose</h2>
           <p className="ghost__copy">
-            We track user response through meaningful metrics and
-            refine every detail until the experience feels effortless.
+            We bring product thinking, interface design, and software
+            engineering together to create digital experiences that are
+            useful, reliable, and ready to grow.
           </p>
         </aside>
       </div>
 
       <div className="hero__foot">
-        <span className="hero__watermark" aria-hidden="true">AIM</span>
+        <span className="hero__watermark" aria-hidden="true">SOTNEX</span>
         <div className="hero__partners">
-          <span className="hero__partners-label">Our Partners</span>
+          <span className="hero__partners-label">What we build</span>
           <ul>
             {partners.map((partner) => (
               <li key={partner.name}>

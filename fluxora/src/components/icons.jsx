@@ -37,46 +37,51 @@ export const Close = (props) => (
   </svg>
 )
 
-/* Partner wordmarks — mark + text, drawn to sit on one baseline. */
+/* Service wordmarks — kept on the template's original baseline. */
 export const partners = [
   {
-    name: 'BookStore',
+    name: 'Mobile Apps',
     mark: (
       <svg viewBox="0 0 20 20" fill="none" stroke="currentColor" strokeWidth="1.4" aria-hidden="true">
-        <path d="M3 4.5A1.5 1.5 0 0 1 4.5 3H9v14H4.5A1.5 1.5 0 0 1 3 15.5v-11ZM17 4.5A1.5 1.5 0 0 0 15.5 3H11v14h4.5a1.5 1.5 0 0 0 1.5-1.5v-11Z" />
+        <rect x="5" y="2" width="10" height="16" rx="2" />
+        <path d="M8 5h4M9 15h2" />
       </svg>
     ),
   },
   {
-    name: 'zantic',
-    mark: (
-      <svg viewBox="0 0 20 20" fill="currentColor" aria-hidden="true">
-        <path d="M2 3h16l-5.6 6.9L18 17H2l5.6-7.1L2 3Zm4.4 1.6 4 5 4-5h-8Z" />
-      </svg>
-    ),
-  },
-  {
-    name: 'Crona',
+    name: 'Websites',
     mark: (
       <svg viewBox="0 0 20 20" fill="none" stroke="currentColor" strokeWidth="1.4" aria-hidden="true">
-        <path d="M10 2.5 17 10l-7 7.5L3 10l7-7.5Z" />
+        <rect x="2" y="3" width="16" height="14" rx="2" />
+        <path d="M2 7h16M6 5h.01M9 5h.01" />
       </svg>
     ),
   },
   {
-    name: 'Mercury',
+    name: 'UI / UX',
     mark: (
-      <svg viewBox="0 0 22 20" fill="none" stroke="currentColor" strokeWidth="1.5" strokeLinejoin="round" aria-hidden="true">
-        <path d="M2 16V6l4.5 6L11 6l4.5 6L20 6v10" />
+      <svg viewBox="0 0 20 20" fill="none" stroke="currentColor" strokeWidth="1.4" aria-hidden="true">
+        <circle cx="10" cy="10" r="7.5" />
+        <path d="M6 12.5 8.5 7l2 4 1.5-2 2 3.5" />
       </svg>
     ),
   },
   {
-    name: 'Wagon',
+    name: 'Custom Software',
     mark: (
       <svg viewBox="0 0 22 20" fill="none" stroke="currentColor" strokeWidth="1.5" strokeLinejoin="round" aria-hidden="true">
-        <path d="M2 5l3.5 11L9 8l3.5 8L16 5" />
-        <circle cx="19" cy="7" r="1.6" />
+        <path d="m7 5-5 5 5 5M15 5l5 5-5 5M13 3l-4 14" />
+      </svg>
+    ),
+  },
+  {
+    name: 'Digital Systems',
+    mark: (
+      <svg viewBox="0 0 22 20" fill="none" stroke="currentColor" strokeWidth="1.5" strokeLinejoin="round" aria-hidden="true">
+        <rect x="2" y="2" width="7" height="7" rx="1" />
+        <rect x="13" y="2" width="7" height="7" rx="1" />
+        <rect x="2" y="13" width="7" height="5" rx="1" />
+        <rect x="13" y="13" width="7" height="5" rx="1" />
       </svg>
     ),
   },
