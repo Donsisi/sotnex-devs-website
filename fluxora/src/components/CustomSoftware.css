@@ -47,6 +47,7 @@
 .custom-software__content {
   position: relative;
   z-index: 2;
+  z-index: 2;
   width: min(100% - 2 * var(--gutter), 1440px);
   margin-inline: auto;
   padding-block: 110px;
